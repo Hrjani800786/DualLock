@@ -1,3 +1,5 @@
+https://duallock.lovable.app/
+
 # DualLock 2
 
 A colourful Windows 11 style lock screen that covers every monitor, each with its own wallpaper.
